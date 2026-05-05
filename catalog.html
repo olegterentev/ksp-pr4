@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог игр – «Мир Настолок»</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="catalog.html">Каталог</a></li>
+    <li><a href="basket.html">Корзина</a></li>
+  </ul>
+
+  <main class="main-content">
+    <h1>Каталог игр «Мир Настолок»</h1>
+
+    <div class="filter-section" style="text-align: center; margin: 20px 0;">
+      <label for="category-filter" style="font-size: 16px; font-weight: bold;">Фильтр по категориям: </label>
+      <select id="category-filter" style="padding: 8px; font-size: 16px; border-radius: 5px;">
+        <option value="all">Все игры</option>
+        <option value="party">Для вечеринок</option>
+        <option value="family">Семейные</option>
+        <option value="strategy">Стратегии</option>
+        <option value="duel">Дуэльные</option>
+      </select>
+    </div>
+
+    <div id="product-grid">
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Онлайн‑каталог «Мир Настолок». Все права защищены.</p>
+  </footer>
+  <script src="data.js"></script>
+  <script src="catalog.js"></script>
+  <script src="basket.js"></script>
+</body>
+</html>

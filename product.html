@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title id="page-title">Загрузка... – «Мир Настолок»</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+  <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="catalog.html">Каталог</a></li>
+    <li><a href="basket.html">Корзина</a></li>
+  </ul>
+
+  <main class="main-content">
+    <h1 id="product-title">Загрузка...</h1>
+
+    <div class="product-detail-container" id="product-content" style="display: none;">
+      <div class="product-gallery">
+        <div class="image-and-characteristics-wrapper">
+          <div class="slider-container" style="position: relative; display: inline-block;">
+             <button id="prev-btn" style="position: absolute; top: 50%; left: 10px; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; cursor: pointer; padding: 10px; border-radius: 5px;">&#10094;</button>
+             <img id="main-product-image" src="" alt="Изображение товара" width="400">
+             <button id="next-btn" style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; font-size: 24px; cursor: pointer; padding: 10px; border-radius: 5px;">&#10095;</button>
+          </div>
+          <div class="product-characteristics" id="product-characteristics">
+          </div>
+        </div>
+        <div class="thumbnail-container" id="product-thumbnails" style="display: none;">
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h2>Описание</h2>
+        <p class="detailed-description" id="product-desc"></p>
+        
+        <h2>Цена: <span id="product-price"></span> руб.</h2>
+        
+        <button id="add-to-cart-btn" class="btn-primary" style="margin-top: 15px; padding: 10px 20px; font-size: 16px; background-color: RGB(0, 123, 255); color: white; border: none; border-radius: 5px; cursor: pointer;">Добавить в корзину</button>
+      </div>
+    </div>
+
+
+    <div id="product-error" style="display: none; text-align: center; margin-top: 50px;">
+        <h2>Товар не найден :(</h2>
+        <p>Возможно, вы перешли по неверной ссылке.</p>
+        <a href="catalog.html">Вернуться в каталог</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Онлайн‑каталог «Мир Настолок». Все права защищены.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="product.js"></script>
+  <script src="basket.js"></script>
+</body>
+</html>
